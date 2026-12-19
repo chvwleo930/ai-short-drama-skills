@@ -1,0 +1,27 @@
+{
+  "project": "midnight-teahouse",
+  "episode": "EP01",
+  "aspect_ratio": "9:16",
+  "shots": [
+    {
+      "shot_id": "EP01-S01-001",
+      "scene_id": "S01",
+      "duration_sec": 3.5,
+      "camera": "Medium close-up, slow dolly in, 50mm",
+      "action": "Lin sets a cracked porcelain cup on the wooden counter as rain streaks the window.",
+      "characters": ["lin_mei"],
+      "dialogue": "You are ten minutes late.",
+      "audio_ref": "audio/EP01-S01-001.wav",
+      "status": "locked"
+    },
+    {
+      "shot_id": "EP01-S01-002",
+      "scene_id": "S01",
+      "duration_sec": 2.8,
+      "camera": "Reverse over-the-shoulder, static",
+      "action": "Chen lowers his umbrella and reveals a sealed brass envelope.",
+      "characters": ["chen_yu", "lin_mei"],
+      "status": "draft"
+    }
+  ]
+}

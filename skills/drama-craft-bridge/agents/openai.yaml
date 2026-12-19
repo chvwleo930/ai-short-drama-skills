@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧导演桥"
+  short_description: "整合剧本、分镜、镜头语言、影音生成与质量验收的短剧制作工作流"
+  default_prompt: "请用 $drama-craft-bridge 整理这个 AI 短剧项目的创作事实、跨阶段交接、镜头选择和生成验收。"
